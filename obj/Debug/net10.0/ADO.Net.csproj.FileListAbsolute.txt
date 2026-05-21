@@ -1,0 +1,60 @@
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\ADO.Net.exe
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\ADO.Net.deps.json
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\ADO.Net.runtimeconfig.json
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\ADO.Net.pdb
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\HP\Desktop\ADO.Net\bin\Debug\net10.0\Npgsql.dll
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.AssemblyInfo.cs
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.sourcelink.json
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.csproj.Up2Date
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\refint\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.pdb
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ADO.Net.genruntimeconfig.cache
+C:\Users\HP\Desktop\ADO.Net\obj\Debug\net10.0\ref\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.AssemblyInfo.cs
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.sourcelink.json
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\refint\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.pdb
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\ADO.Net.exe
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\ADO.Net.deps.json
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\ADO.Net.runtimeconfig.json
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\ADO.Net.pdb
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\HP\Desktop\ADO.Net — 2\bin\Debug\net10.0\Npgsql.dll
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.csproj.Up2Date
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ADO.Net.genruntimeconfig.cache
+C:\Users\HP\Desktop\ADO.Net — 2\obj\Debug\net10.0\ref\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\ADO.Net.exe
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\ADO.Net.deps.json
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\ADO.Net.runtimeconfig.json
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\ADO.Net.pdb
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\bin\Debug\net10.0\Npgsql.dll
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.AssemblyInfo.cs
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.sourcelink.json
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.csproj.Up2Date
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\refint\ADO.Net.dll
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.pdb
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ADO.Net.genruntimeconfig.cache
+C:\Users\HP\Desktop\ADO.Net — 2 — crud\obj\Debug\net10.0\ref\ADO.Net.dll
